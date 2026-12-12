@@ -1,0 +1,470 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LEGEND GROUP | Lincoln 100LV</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#080808;color:white;font-family:Arial,sans-serif}
+:root{--red:#ed1020;--panel:#151515}
+
+header{
+ position:sticky;top:0;z-index:10;background:#090909;
+ padding:18px 6%;display:flex;justify-content:space-between;
+ align-items:center;flex-wrap:wrap;border-bottom:1px solid #333;
+}
+.logo{font-size:24px;font-weight:900;color:var(--red)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--red)}
+
+section{padding:75px 8%}
+.hero{
+ min-height:85vh;display:flex;align-items:center;
+ background:linear-gradient(90deg,#050505ed,#05050577),
+ url("images/hero.jpg") center/cover;
+}
+.hero h1{font-size:clamp(45px,9vw,90px)}
+.hero p{margin:20px 0;color:#ccc;font-size:18px}
+.red{color:var(--red)}
+
+.btn{
+ display:inline-block;padding:13px 22px;background:var(--red);
+ color:white;border:0;border-radius:5px;text-decoration:none;
+ font-weight:bold;cursor:pointer;
+}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:35px}
+.heading p{color:#aaa;margin-top:10px}
+.about{max-width:850px;margin:auto;text-align:center;line-height:1.9;color:#bbb}
+
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:20px;
+}
+.card{background:var(--panel);border:1px solid #333;border-radius:10px;overflow:hidden;text-align:center}
+.card img{width:100%;height:220px;object-fit:cover;background:#222}
+.card h3{padding:15px;color:var(--red)}
+.card p{padding:0 12px 20px;color:#aaa}
+
+.banner{text-align:center;background:#210808;border-block:1px solid #511}
+.banner h2{font-size:35px;margin:10px}
+
+form{max-width:550px;margin:auto}
+input,textarea{
+ width:100%;padding:14px;margin:8px 0;background:#171717;
+ color:white;border:1px solid #444;border-radius:5px;
+}
+textarea{height:110px}
+
+footer{text-align:center;background:#050505;padding:30px;color:#aaa}
+footer h3{color:var(--red);margin-bottom:10px}
+
+/* LEGEND AI BUTTON */
+.ai-button{
+ position:fixed;bottom:22px;right:22px;z-index:30;
+ background:var(--red);color:white;padding:16px 23px;
+ border:0;border-radius:50px;font-weight:bold;cursor:pointer;
+ box-shadow:0 0 20px #ed102066;
+}
+
+/* AI WINDOW */
+.ai-window{
+ display:none;position:fixed;z-index:40;right:15px;bottom:85px;
+ width:min(410px,calc(100% - 30px));height:570px;
+ max-height:78vh;background:#101010;border:1px solid #77121b;
+ border-radius:13px;overflow:hidden;
+ box-shadow:0 0 30px #000;
+}
+.ai-header{
+ background:#26090c;padding:15px;display:flex;
+ justify-content:space-between;align-items:center;
+}
+.ai-header strong{color:var(--red);font-size:17px}
+.ai-header button{background:none;color:white;border:0;font-size:25px;cursor:pointer}
+
+.ai-status{font-size:11px;color:#aaa;margin-top:5px}
+.status-dot{color:#ffb000}
+.status-dot.online{color:#21d477}
+
+.ai-tools{
+ display:flex;gap:6px;padding:9px;background:#151515;
+ border-bottom:1px solid #292929;
+}
+.ai-tools button{
+ background:#292929;color:white;border:0;
+ padding:7px 9px;border-radius:5px;cursor:pointer;
+ font-size:11px;
+}
+.ai-tools button:hover,.ai-tools button.active{background:var(--red)}
+
+.ai-messages{
+ height:calc(100% - 175px);overflow-y:auto;padding:15px;
+ display:flex;flex-direction:column;gap:12px;
+}
+.message{
+ padding:12px;border-radius:9px;max-width:92%;
+ font-size:14px;line-height:1.6;white-space:pre-wrap;
+ overflow-wrap:anywhere;
+}
+.user{background:#70131b;align-self:flex-end}
+.bot{background:#242424;align-self:flex-start}
+.bot a{color:#ff6973}
+.message small{display:block;color:#aaa;margin-top:8px}
+
+.ai-input{
+ position:absolute;bottom:0;width:100%;display:flex;
+ gap:7px;padding:10px;background:#181818;
+}
+.ai-input input{margin:0;min-width:0}
+.ai-input button{
+ background:var(--red);color:white;border:0;
+ padding:0 15px;border-radius:5px;cursor:pointer;
+}
+.ai-input button:disabled{opacity:.5;cursor:not-allowed}
+
+.ai-actions{
+ display:flex;justify-content:space-between;
+ padding:7px 12px;background:#111;
+}
+.ai-actions button{
+ background:none;color:#aaa;border:0;
+ font-size:11px;cursor:pointer;
+}
+.ai-actions button:hover{color:white}
+
+@media(max-width:600px){
+ header{justify-content:center}
+ nav{justify-content:center}
+ section{padding:55px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">LEGEND GROUP ★</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#members">Members</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <div>
+  <p class="red"><b>LINCOLN 100LV STUDENTS</b></p>
+  <h1>WE ARE<br><span class="red">LEGENDS.</span></h1>
+  <p>UNITED WE STAND, LEGENDS FOREVER.</p>
+  <a href="#about" class="btn">Discover Our Family</a>
+ </div>
+</section>
+
+<section id="about">
+ <div class="heading">
+  <h2>ABOUT <span class="red">US</span></h2>
+  <p>One class. One family. One unforgettable journey.</p>
+ </div>
+ <div class="about">
+  LEGEND GROUP is a friendship community for Lincoln 100LV students.
+  We believe in unity, respect, teamwork, learning and creating
+  unforgettable memories together. We are more than classmates.
+  We are a family!
+ </div>
+</section>
+
+<section id="members">
+ <div class="heading">
+  <h2>OUR <span class="red">MEMBERS</span></h2>
+  <p>Every legend has a place in our story.</p>
+ </div>
+ <div class="cards">
+  <div class="card"><img src="images/member1.jpg" alt="Member 1"><h3>LEGEND 01</h3><p>Lincoln 100LV Student</p></div>
+  <div class="card"><img src="images/member2.jpg" alt="Member 2"><h3>LEGEND 02</h3><p>Lincoln 100LV Student</p></div>
+  <div class="card"><img src="images/member3.jpg" alt="Member 3"><h3>LEGEND 03</h3><p>Lincoln 100LV Student</p></div>
+  <div class="card"><img src="images/member4.jpg" alt="Member 4"><h3>LEGEND 04</h3><p>Lincoln 100LV Student</p></div>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="heading">
+  <h2>OUR <span class="red">MEMORIES</span></h2>
+  <p>Moments that make our friendship special.</p>
+ </div>
+ <div class="cards">
+  <div class="card"><img src="images/gallery1.jpg" alt="Memory 1"></div>
+  <div class="card"><img src="images/gallery2.jpg" alt="Memory 2"></div>
+  <div class="card"><img src="images/gallery3.jpg" alt="Memory 3"></div>
+  <div class="card"><img src="images/gallery4.jpg" alt="Memory 4"></div>
+ </div>
+</section>
+
+<section class="banner">
+ <h2>UNITED WE STAND.</h2>
+ <h2 class="red">LEGENDS FOREVER.</h2>
+ <p style="margin:15px;color:#ccc">Together today. Legends tomorrow.</p>
+</section>
+
+<section id="contact">
+ <div class="heading">
+  <h2>CONTACT <span class="red">US</span></h2>
+  <p>Get in touch with the LEGEND GROUP family.</p>
+ </div>
+ <form id="contactForm">
+  <input id="name" placeholder="Your name" required>
+  <input id="email" type="email" placeholder="Your email" required>
+  <textarea id="contactText" placeholder="Your message" required></textarea>
+  <button class="btn">Submit Message</button>
+  <p id="contactStatus"></p>
+ </form>
+</section>
+
+<footer>
+ <h3>LEGEND GROUP ★</h3>
+ <p>LINCOLN 100LV STUDENTS</p>
+ <p>UNITED WE STAND, LEGENDS FOREVER.</p>
+ <p style="margin-top:15px">© 2026 LEGEND GROUP</p>
+</footer>
+
+<!-- LEGEND AI -->
+<button class="ai-button" onclick="toggleAI()">✦ LEGEND AI</button>
+
+<div class="ai-window" id="aiWindow">
+
+ <div class="ai-header">
+  <div>
+   <strong>✦ LEGEND AI</strong>
+   <div class="ai-status">
+    <span class="status-dot" id="statusDot">●</span>
+    <span id="statusText">Checking connection...</span>
+   </div>
+  </div>
+  <button onclick="toggleAI()">×</button>
+ </div>
+
+ <div class="ai-tools">
+  <button class="active" onclick="setMode('General',this)">General</button>
+  <button onclick="setMode('Learning',this)">Learning</button>
+  <button onclick="setMode('Coding',this)">Coding</button>
+  <button onclick="setMode('Writing',this)">Writing</button>
+ </div>
+
+ <div class="ai-messages" id="messages">
+  <div class="message bot">
+   Welcome to LEGEND AI! ★
+
+   Your intelligent student assistant.
+
+   Ask me about education, coding, technology,
+   research or general knowledge.
+  </div>
+ </div>
+
+ <div class="ai-actions">
+  <button onclick="clearChat()">＋ New conversation</button>
+  <button onclick="checkAIStatus()">● Check connection</button>
+ </div>
+
+ <div class="ai-input">
+  <input id="question" maxlength="4000"
+   placeholder="Ask LEGEND AI..."
+   onkeydown="if(event.key==='Enter')sendMessage()">
+  <button id="sendButton" onclick="sendMessage()">Send</button>
+ </div>
+
+</div>
+
+<script>
+// ===================================
+// LEGEND GROUP WEBSITE JAVASCRIPT
+// ===================================
+
+// AI CONFIGURATION
+const API_URL = "/api/chat";
+
+let currentMode = "General";
+let history = [];
+let waiting = false;
+
+// OPEN / CLOSE AI
+function toggleAI(){
+ const windowAI = document.getElementById("aiWindow");
+
+ windowAI.style.display =
+  windowAI.style.display === "block" ? "none" : "block";
+
+ if(windowAI.style.display === "block"){
+  checkAIStatus();
+  document.getElementById("question").focus();
+ }
+}
+
+// CHANGE AI MODE
+function setMode(mode,button){
+ currentMode = mode;
+
+ document.querySelectorAll(".ai-tools button")
+  .forEach(btn => btn.classList.remove("active"));
+
+ button.classList.add("active");
+
+ addMessage("AI mode changed to " + mode,"bot");
+}
+
+// DISPLAY MESSAGE
+function addMessage(text,type){
+ const box = document.getElementById("messages");
+ const element = document.createElement("div");
+
+ element.className = "message " + type;
+ element.textContent = text;
+
+ box.appendChild(element);
+ box.scrollTop = box.scrollHeight;
+
+ return element;
+}
+
+// SEND MESSAGE TO REAL AI BACKEND
+async function sendMessage(){
+
+ if(waiting)return;
+
+ const input = document.getElementById("question");
+ const sendButton = document.getElementById("sendButton");
+
+ const question = input.value.trim();
+
+ if(!question)return;
+
+ input.value = "";
+
+ addMessage(question,"user");
+
+ const loading = addMessage("LEGEND AI is thinking...","bot");
+
+ waiting = true;
+ sendButton.disabled = true;
+ sendButton.textContent = "...";
+
+ try{
+
+  const response = await fetch(API_URL,{
+   method:"POST",
+   headers:{
+    "Content-Type":"application/json"
+   },
+   body:JSON.stringify({
+    message:question,
+    history:history,
+    mode:currentMode
+   })
+  });
+
+  const data = await response.json();
+
+  if(!response.ok){
+   throw new Error(data.error || "AI server error");
+  }
+
+  if(!data.reply){
+   throw new Error("No AI response received");
+  }
+
+  loading.textContent = data.reply;
+
+  // SAVE CONVERSATION CONTEXT
+  history.push(
+   {role:"user",content:question},
+   {role:"assistant",content:data.reply}
+  );
+
+  history = history.slice(-8);
+
+ }catch(error){
+
+  loading.textContent =
+   "Connection error: " + error.message +
+   "\n\nMake sure your Node.js backend is running.";
+
+  console.error("LEGEND AI:",error);
+
+ }finally{
+
+  waiting = false;
+  sendButton.disabled = false;
+  sendButton.textContent = "Send";
+  input.focus();
+
+ }
+}
+
+// CLEAR CONVERSATION
+function clearChat(){
+
+ history = [];
+
+ document.getElementById("messages").innerHTML = "";
+
+ addMessage(
+  "Welcome back to LEGEND AI! ★\nHow can I help you today?",
+  "bot"
+ );
+}
+
+// CHECK BACKEND STATUS
+async function checkAIStatus(){
+
+ const statusText = document.getElementById("statusText");
+ const statusDot = document.getElementById("statusDot");
+
+ try{
+
+  const response = await fetch("/api/status");
+
+  if(!response.ok)throw new Error("Server unavailable");
+
+  const data = await response.json();
+
+  statusText.textContent = data.status === "online"
+   ? "Backend connected"
+   : "Backend unavailable";
+
+  statusDot.classList.toggle(
+   "online",
+   data.status === "online"
+  );
+
+ }catch(error){
+
+  statusText.textContent = "Backend offline";
+  statusDot.classList.remove("online");
+
+ }
+}
+
+// CONTACT FORM DEMO
+document.getElementById("contactForm")
+.addEventListener("submit",function(event){
+
+ event.preventDefault();
+
+ document.getElementById("contactStatus")
+ .textContent =
+ "Thank you! Your demo message has been received on this page.";
+
+ this.reset();
+
+});
+</script>
+
+</body>
+</html>

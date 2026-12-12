@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LEGEND GROUP | Lincoln 100LV Student</title>
+<link rel="stylesheet" href="/CSS/style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+<nav>
+  <a href="#home" class="logo">LEGEND<span> GROUP.</span></a>
+
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" onclick="closeMenu()">Home</a></li>
+    <li><a href="#about" onclick="closeMenu()">About</a></li>
+    <li><a href="#members" onclick="closeMenu()">Members</a></li>
+    <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+    <li><a href="#friendship" onclick="closeMenu()">Friendship</a></li>
+    <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+  </ul>
+</nav>
+</header>
+
+<!-- HERO SECTION -->
+
+<div class="hero" id="home">
+  <div class="hero-content">
+
+    <div class="tag">LINCOLN 100LV STUDENT</div>
+
+    <h1>LEGEND<br><span>GROUP.</span></h1>
+
+    <p>
+      United We Stand, Legends Forever.<br>
+      One Class. One Family. Endless Memories.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#about" class="btn btn-primary">DISCOVER US</a>
+      <a href="#gallery" class="btn btn-outline">OUR MEMORIES</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about" class="reveal">
+
+  <div class="section-heading">
+    <small>WHO WE ARE</small>
+    <h2>ABOUT <span>LEGEND GROUP</span></h2>
+    <p>A friendship that goes beyond the classroom.</p>
+  </div>
+
+  <div class="about-grid">
+
+    <div class="about-image photo-frame">
+      <img src="/IMAGES/Three Friends Under the Blue Sky.png"
+           alt="Legend Group students"
+           onerror="this.style.display='none'">
+      <div class="placeholder">
+        <div class="camera">📸</div>
+        <strong></strong>
+        <small>RED HACKERS</small>
+      </div>
+    </div>
+
+    <div class="about-text">
+      <h3>WE ARE <span>RED TEAMER</span></h3>
+
+      <p>
+        Welcome to LEGEND GROUP, a community of classmates
+        brought together by education, friendship and ambition.
+      </p>
+
+      <p>
+        We believe that school is not only about books and
+        examinations. It is also about creating memories,
+        supporting one another and building friendships
+        that last beyond graduation.
+      </p>
+
+      <p>
+        We are proud of our identity as
+        <span class="highlight">LINCOLN 100LV STUDENT.</span>
+      </p>
+
+      <p>
+        Our mission is simple: stay united, learn together,
+        grow together and make every moment count.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- STATISTICS -->
+
+<section class="stats reveal">
+
+  <div class="stat">
+    <h2>100LV</h2>
+    <p>STUDENT COMMUNITY</p>
+  </div>
+
+  <div class="stat">
+    <h2>∞</h2>
+    <p>FRIENDSHIP</p>
+  </div>
+
+  <div class="stat">
+    <h2>1</h2>
+    <p>UNITED FAMILY</p>
+  </div>
+
+</section>
+
+<!-- MEMBERS -->
+
+<section id="members" class="reveal">
+
+  <div class="section-heading">
+    <small>OUR PEOPLE</small>
+    <h2>GROUP <span>MEMBERS</span></h2>
+    <p>Meet the people who make our group special.</p>
+  </div>
+
+  <div class="members-grid">
+
+    <div class="member-card">
+      <div class="member-photo photo-frame">
+        <img src="/IMAGES/AK-image.jpeg" alt="Member 1"
+             onerror="this.style.display='none'">
+        <div class="placeholder">
+          <div class="camera"></div>
+          <strong></strong>
+          <small></small>
+        </div>
+      </div>
+      <div class="member-info">
+        <h3>IDRIS (A.K)</h3>
+        <p>LEGEND GROUP MEMBER</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <div class="member-photo photo-frame">
+        <img src="/IMAGES/ABDUL (2).jpeg" alt="Member 2"
+             onerror="this.style.display='none'">
+        <div class="placeholder">
+          <div class="camera"></div>
+          <strong></strong>
+          <small></small>
+        </div>
+      </div>
+      <div class="member-info">
+        <h3>ABDULRAZAK</h3>
+        <p>LEGEND GROUP MEMBER</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <div class="member-photo photo-frame">
+        <img src="/IMAGES/SAAD (3).jpeg" alt="Member 3"
+             onerror="this.style.display='none'">
+        <div class="placeholder">
+          <div class="camera"></div>
+          <strong></strong>
+          <small></small>
+        </div>
+      </div>
+      <div class="member-info">
+        <h3>AL HASSAN(SA'AD)</h3>
+        <p>LEGEND GROUP MEMBER</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery" class="reveal">
+
+  <div class="section-heading">
+    <small>OUR MOMENTS</small>
+    <h2>MEMORIES <span>GALLERY</span></h2>
+    <p>Every picture tells a story.</p>
+  </div>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-item photo-frame">
+      <img src="images/gallery1.jpg" alt="Group memory"
+           onclick="openImage(this)" onerror="this.style.display='none'">
+      <div class="placeholder">
+        <div class="camera">📷</div>
+        <strong>GROUP MEMORY 01</strong>
+        <small>ADD gallery1.jpg</small>
+      </div>
+    </div>
+
+    <div class="gallery-item photo-frame">
+      <img src="images/gallery2.jpg" alt="School memory"
+           onclick="openImage(this)" onerror="this.style.display='none'">
+      <div class="placeholder">
+        <div class="camera">📷</div>
+        <strong>GROUP MEMORY 02</strong>
+        <small>ADD gallery2.jpg</small>
+      </div>
+    </div>
+
+    <div class="gallery-item photo-frame">
+      <img src="images/gallery3.jpg" alt="Friendship memory"
+           onclick="openImage(this)" onerror="this.style.display='none'">
+      <div class="placeholder">
+        <div class="camera">📷</div>
+        <strong>GROUP MEMORY 03</strong>
+        <small>ADD gallery3.jpg</small>
+      </div>
+    </div>
+
+    <div class="gallery-item photo-frame">
+      <img src="images/graduation.jpg" alt="Graduation"
+           onclick="openImage(this)" onerror="this.style.display='none'">
+      <div class="placeholder">
+        <div class="camera">📷</div>
+        <strong>GRADUATION</strong>
+        <small>ADD graduation.jpg</small>
+      </div>
+    </div>
+
+    <div class="gallery-item photo-frame">
+      <img src="images/outing.jpg" alt="Group outing"
+           onclick="openImage(this)" onerror="this.style.display='none'">
+      <div class="placeholder">
+        <div class="camera">📷</div>
+        <strong>GROUP OUTING</strong>
+        <small>ADD outing.jpg</small>
+      </div>
+    </div>
+
+    <div class="gallery-item photo-frame">
+      <img src="" alt="Classroom"
+           onclick="openImage(this)" onerror="this.style.display='none'">
+      <div class="placeholder">
+        <div class="camera">📷</div>
+        <strong>CLASSROOM</strong>
+        <small>ADD classroom.jpg</small>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" onclick="closeImage()">
+  <button onclick="closeImage()">×</button>
+  <img id="lightboxImage" src="" alt="Gallery preview">
+</div>
+
+<!-- FRIENDSHIP -->
+
+<section id="friendship" class="reveal">
+
+  <div class="friendship">
+
+    <small style="color:#ff1838;letter-spacing:4px">
+      OUR IDENTITY
+    </small>
+
+    <h2>CYBER SECURITY<br>
+      <span>SOFTWARE ENGINEERING</span>
+    </h2>
+
+    <p>
+      Different personalities. Different dreams.
+      One unforgettable journey.
+
+      We are more than classmates.
+      We are friends, partners in learning and
+      one united family.
+    </p>
+
+    <h3 style="color:#ff1838;letter-spacing:3px">
+      LEGEND GROUP.
+    </h3>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="reveal">
+
+  <div class="section-heading">
+    <small>STAY CONNECTED</small>
+    <h2>CONTACT <span>US</span></h2>
+    <p>Let's keep our friendship alive.</p>
+  </div>
+
+  <div class="contact-box">
+
+    <p>
+      Welcome to the LEGEND GROUP community.
+      Share memories, celebrate achievements and
+      stay connected with your classmates.
+    </p>
+
+    <!-- Replace # with your actual group invitation link -->
+    <a href="#" class="btn btn-primary"
+       onclick="alert('https://chat.whatsapp.com/Dbk3XheBlOvDfgBavTGJQk!'); return false;">
+      JOIN OUR COMMUNITY
+    </a>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <h2>LEGEND GROUP.</h2>
+
+  <p>
+    <br>
+    LINCOLN UNIVERSITY MALYSIA 100LV STUDENT<br><br>
+    <strong>IDRIS ADAMU UMAR</strong><br>
+    © <span id="year"></span> LEGEND GROUP. All Rights Reserved.
+  </p>
+
+</footer>
+<script src="/JS/script.js"></script>
+
+</body>
+</html>
